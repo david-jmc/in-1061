@@ -10,7 +10,7 @@ Este repositório contém o material prático para o estudo de **Virtual IoT Dev
 ## Requisitos de Ambiente
 Certifique-se de instalar as dependências de desenvolvimento (CURL e cJSON):
 ```bash
-sudo apt update && sudo apt install build-essential cmake libcurl4-openssl-dev libcjson-dev```
+sudo apt update && sudo apt install build-essential cmake libcurl4-openssl-dev libcjson-dev
 
 # 1. Crie a pasta de build para manter a raiz limpa
 mkdir -p build && cd build
